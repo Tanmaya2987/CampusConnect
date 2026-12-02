@@ -1,4 +1,4 @@
-const API_URL = 'https://campusconnect-api-v54p.onrender.com/';
+const API_URL = 'https://campusconnect-api-v54p.onrender.com';
 const TOKEN_KEY = 'campus_token';
 
 export function getToken() {
