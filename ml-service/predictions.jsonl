@@ -1,0 +1,1 @@
+{"time": "2026-12-01T09:24:48.704+00:00", "model_version": "v1", "inputs": {"cgpa": 8.2, "internships": 2, "projects": 4, "coding_score": 75.0}, "probability": 0.9299, "latency_ms": 198.24}
