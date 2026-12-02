@@ -1,11 +1,7 @@
-import { defineConfig } from 'vitest/config';
+
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
 
 export default defineConfig({
-  test: {
-    environment: 'node',
-    setupFiles: ['./tests/setup.js'],
-    testTimeout: 20000,
-    hookTimeout: 30000,
-    fileParallelism: false,
-  },
+  plugins: [react()],
 });
