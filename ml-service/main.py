@@ -26,7 +26,7 @@ LOG_TARGET = os.getenv('PREDICTION_LOG', 'predictions.jsonl')   # a file name, o
 LOG_TO_STDOUT = LOG_TARGET.lower() == 'stdout'
 LOG_FILE = Path(LOG_TARGET)
 
-DEFAULT_ORIGINS = 'http://localhost:5173,http://localhost:8080'
+DEFAULT_ORIGINS = 'http://localhost:5173,http://localhost:8080,https://campusconnect-p4ed.onrender.com/'
 CORS_ORIGINS = [o.strip() for o in os.getenv('CORS_ORIGINS', DEFAULT_ORIGINS).split(',')]
 
 
