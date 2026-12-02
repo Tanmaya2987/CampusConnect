@@ -8,7 +8,7 @@ import Predict from './pages/Predict';
 // These pages are downloaded only when the user visits them
 const EventDetails = lazy(() => import('./pages/EventDetails'));
 const CreateEvent = lazy(() => import('./pages/CreateEvent'));
-const Login = lazy(() => import('./pages/Login'));
+const Login = lazy(() => import('./pages/login'));
 const Register = lazy(() => import('./pages/Register'));
 
 export default function App() {
