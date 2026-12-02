@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "node --watch --env-file=.env server.js",
     "start": "node server.js",
-    "test": "vitest run",
+    "test": "node --env-file=.env ./node_modules/vitest/vitest.mjs run",
     "test:watch": "vitest",
     "db:setup": "node --env-file=.env db/run.js db/schema.sql",
     "db:seed": "node --env-file=.env db/run.js db/seed.sql",
